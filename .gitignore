@@ -1,0 +1,10 @@
+.venv/
+build/
+dist/
+models/
+pruebas/
+__pycache__/
+*.spec
+*.lnk
+# copias de prueba que generan las pruebas: llevan la ruta de tu usuario de Windows
+tests/fixtures/*.recuperable.txt

@@ -1,0 +1,4 @@
+PySide6
+faster-whisper
+av<18
+sherpa-onnx==2.0.3

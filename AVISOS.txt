@@ -1,0 +1,21 @@
+Scriba usa software de terceros. Cada componente conserva su propia licencia
+(versiones de la copia de desarrollo; texto completo en cada proyecto):
+
+- faster-whisper ............ MIT
+- CTranslate2 ............... MIT
+- Modelo Whisper "small" .... MIT (OpenAI Whisper; conversion Systran/faster-whisper-small)
+- ONNX Runtime .............. MIT
+- sherpa-onnx ............... Apache-2.0
+- Modelo de segmentacion de hablantes (pyannote 3.0, version de sherpa-onnx) ... MIT
+- Modelo de voz 3D-Speaker (embeddings) ..... Apache-2.0
+- PyAV (av) ................. BSD-3-Clause; incluye librerias de FFmpeg (LGPL) y codecs
+                              como libmp3lame (LGPL), libopus, libvpx, dav1d y OpenCORE-AMR
+- NumPy ..................... BSD-3-Clause
+- Qt for Python (PySide6) ... LGPL-3.0 (https://www.qt.io/ ; el codigo fuente de Qt se
+                              puede pedir en https://download.qt.io/). Las librerias de Qt
+                              van sueltas en la carpeta _internal, de modo que se pueden
+                              sustituir por otra version compatible.
+- PyInstaller (solo para empaquetar) ... GPL-2.0 con excepcion: no afecta a este programa
+
+PENDIENTE de revisar antes de publicar: textos de licencia completos de cada uno
+y con que opciones esta compilado el FFmpeg de PyAV.
